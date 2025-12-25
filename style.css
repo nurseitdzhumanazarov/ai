@@ -1,0 +1,97 @@
+body {
+  background: radial-gradient(circle at top, #020617, #000);
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding-top: 25px;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+.searchBox {
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 10px 14px;
+  width: 260px;
+  border-radius: 14px;
+  border: none;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: none;
+  background: #22c55e;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: .9;
+}
+
+#resultCard {
+  max-width: 360px;
+  margin: 0 auto;
+  margin-top: 12px;
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0,0,0,.5);
+}
+
+#coverImg {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 8px;
+}
+
+#songTitle {
+  margin: 4px 0;
+}
+
+#songArtist {
+  margin: 0;
+  opacity: .85;
+}
+
+#songDate {
+  margin-top: 2px;
+  opacity: .7;
+  font-size: 13px;
+}
+
+#lyricsBox {
+  margin-top: 14px;
+  max-height: 260px;
+  overflow-y: auto;
+  text-align: left;
+  padding: 8px;
+}
+
+.line {
+  opacity: .4;
+  font-size: 15px;
+  margin: 3px 0;
+}
+
+.active {
+  color: #38bdf8;
+  opacity: 1;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.hidden {
+  display: none;
+}
+
+#status {
+  opacity: .8;
+}

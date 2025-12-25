@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Music Finder Karaoke</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎤 Music Finder Karaoke</h1>
+
+<div class="searchBox">
+  <input id="songInput" type="text" placeholder="Type song or artist name...">
+  <button onclick="searchMusic()">Search</button>
+</div>
+
+<p id="status"></p>
+
+<div id="resultCard" class="hidden">
+
+  <img id="coverImg">
+
+  <h2 id="songTitle"></h2>
+  <h3 id="songArtist"></h3>
+  <p id="songDate"></p>
+
+  <audio id="previewPlayer" controls onplay="startKaraoke()"></audio>
+
+  <div id="lyricsBox">
+    <div id="lyricsLines"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
